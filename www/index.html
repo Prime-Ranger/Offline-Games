@@ -2,19 +2,20 @@
 <html lang="en">
 <head>
  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#f5f2ff"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
- <title>Joypad · Mini games</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="games.css">
+ <title>Joypad · Mini games</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="games.css"><link rel="stylesheet" href="new-games.css">
 </head>
 <body>
  <main class="app">
   <header class="top"><div class="brand"><span class="brand-star">✳</span><span>joypad</span></div><button id="sound" class="sound" aria-label="Sound on">♫</button></header>
   <section class="welcome"><div><p class="kicker">TWO PLAYERS. ONE PHONE. ALL FUN.</p><h1>Pick a game<br><em>and jump in!</em></h1></div><div class="hero-art" aria-hidden="true"><span>✦</span><span>●</span><span>✳</span></div></section>
   <nav class="filters" id="filters"></nav>
-  <section class="shelf-head"><div><span id="gameTotal">32</span> pocket-sized games</div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Find a game" autocomplete="off"></label></section>
+  <section class="shelf-head"><div><span id="gameTotal">37</span> pocket-sized games</div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Find a game" autocomplete="off"></label></section>
   <section id="shelf" class="shelf" aria-label="Game library"></section>
   <footer><span>✳ JOYPAD</span><span>Pick up & play · Works offline</span></footer>
  </main>
  <div id="setup" class="overlay" hidden><section class="setup-card" role="dialog" aria-modal="true" aria-labelledby="setupTitle"><button id="closeSetup" class="close" aria-label="Close">×</button><div class="setup-icon" id="setupIcon"></div><p class="kicker">READY WHEN YOU ARE</p><h2 id="setupTitle">Choose how to play</h2><p class="setup-sub" id="setupDesc"></p><div class="mode-options"><button class="mode-card selected" data-mode="ai"><span class="mode-symbol">✦</span><span><b>1 player</b><small>Play against AI</small></span><span class="radio"></span></button><button class="mode-card" data-mode="local"><span class="mode-symbol duo">↔</span><span><b>2 players</b><small>Pass & play</small></span><span class="radio"></span></button></div><div id="difficultyBox" class="difficulty"><span>AI difficulty</span><div><button data-level="Easy">Easy</button><button data-level="Medium" class="chosen">Medium</button><button data-level="Hard">Hard</button></div></div><button id="startGame" class="start">LET’S PLAY <span>→</span></button></section></div>
- <div id="play" class="play" hidden><header class="play-top"><button id="exitGame" class="exit">‹ <span>Games</span></button><div class="play-heading"><span id="playIcon"></span><b id="playName"></b></div><button id="restart" class="restart" aria-label="Restart">↻</button></header><div id="gameStatus" class="game-status"></div><div id="gameMount" class="game-mount"></div><div id="playControls" class="play-controls"></div></div>
+ <div id="play" class="play" hidden><header class="game-hud"><button id="exitGame" class="hud-round back" aria-label="Back to games">‹</button><div class="hud-scores"><div class="hud-score"><small>SCORE</small><b id="scoreNow">0</b></div><div class="hud-score all-time"><small>👑 ALL TIME</small><b id="scoreBest">0</b></div></div><button id="hudMenuButton" class="hud-round gear" aria-label="Game settings">⚙</button></header><div id="gameStatus" class="sr-only" aria-live="polite"></div><div id="gameMount" class="game-mount"></div><div id="playControls" class="play-controls"></div><div id="gameResult" class="game-result" hidden></div><canvas id="confetti" class="confetti" aria-hidden="true"></canvas></div>
+ <div id="gameMenu" class="overlay menu-overlay" hidden><section class="setup-card menu-card" role="dialog" aria-modal="true" aria-label="Game settings"><div class="sheet-grabber"></div><p class="kicker">PAUSE THE ACTION</p><h2 id="menuGameName">Joypad</h2><button id="menuSound" class="menu-row"><span>Sound effects</span><b>ON</b></button><button id="menuRestart" class="start">RESTART GAME <span>↻</span></button><button id="menuResume" class="ctrl">Keep playing</button><button id="menuExit" class="text-button">Back to the game shelf</button></section></div>
  <script type="module" src="app.js"></script>
 </body>
 </html>

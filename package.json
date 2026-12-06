@@ -2,7 +2,7 @@
   "name": "pocket-arcade-offline",
   "version": "1.0.0",
   "private": true,
-  "description": "A fully offline collection of 32 local-first games for iPhone",
+  "description": "A fully offline collection of 37 local-first games for iPhone",
   "scripts": {
     "ios:sync": "cap sync ios",
     "ios:open": "cap open ios"
