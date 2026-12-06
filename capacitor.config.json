@@ -1,0 +1,11 @@
+{
+  "appId": "com.pocketarcade.offline",
+  "appName": "Pocket Arcade",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "ios": {
+    "contentInset": "automatic",
+    "backgroundColor": "#10151d",
+    "preferredContentMode": "mobile"
+  }
+}

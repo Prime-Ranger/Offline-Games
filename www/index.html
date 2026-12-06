@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#10151d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Pocket Arcade</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Pocket Arcade home"><span class="brand-mark">✦</span><span>pocket<span class="brand-light">arcade</span></span></a>
+      <button id="soundToggle" class="icon-button" aria-label="Toggle sound" title="Toggle sound">♫</button>
+    </header>
+    <section id="home" class="hero">
+      <p class="eyebrow">YOUR OFFLINE PLAYGROUND</p>
+      <h1>Little games.<br><span>Big brain energy.</span></h1>
+      <p class="hero-copy">25 classics and quick matches, ready whenever you are. No Wi-Fi needed.</p>
+      <div class="hero-meta"><span class="online-dot"></span> All games work offline <span class="meta-divider">·</span> 1 or 2 players</div>
+    </section>
+    <nav class="filters" aria-label="Game filters">
+      <button class="filter active" data-filter="All">All games <span id="gameCount">25</span></button>
+      <button class="filter" data-filter="Strategy">Strategy</button>
+      <button class="filter" data-filter="Quick play">Quick play</button>
+      <button class="filter" data-filter="Cards & chance">Cards & chance</button>
+    </nav>
+    <section class="section-head"><div><p class="eyebrow">PICK YOUR NEXT MOVE</p><h2>Game shelf</h2></div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Find a game" autocomplete="off"></label></section>
+    <section id="games" class="game-grid" aria-live="polite"></section>
+    <footer><span>POCKET ARCADE</span><span>Made for little pockets of free time ✦</span></footer>
+  </main>
+  <dialog id="gameDialog" class="game-dialog">
+    <div class="play-shell">
+      <header class="play-header"><button id="backButton" class="back-button">‹ <span>All games</span></button><div class="play-title"><span id="playIcon">♟</span><strong id="playName">Chess</strong></div><button id="restartButton" class="icon-button" aria-label="Restart game">↻</button></header>
+      <div class="play-controls"><label>Opponent <select id="modeSelect"><option value="ai">Smart AI</option><option value="local">Pass & play</option></select></label><label id="difficultyWrap">Difficulty <select id="difficulty"><option>Easy</option><option selected>Medium</option><option>Hard</option></select></label></div>
+      <div id="status" class="status" aria-live="polite"></div>
+      <div id="gameArea" class="game-area"></div>
+      <div id="helpText" class="help-text"></div>
+      <div class="play-footer"><span><i class="online-dot"></i> No connection required</span><button id="newGameButton" class="text-button">New game</button></div>
+    </div>
+  </dialog>
+  <script src="games.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
