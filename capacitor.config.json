@@ -1,6 +1,6 @@
 {
   "appId": "com.pocketarcade.offline",
-  "appName": "Pocket Arcade",
+  "appName": "Joypad Mini Games",
   "webDir": "www",
   "bundledWebRuntime": false,
   "ios": {

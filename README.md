@@ -1,10 +1,10 @@
-# Pocket Arcade
+# Joypad Mini Games
 
-A local-first, offline game collection for iPhone, built with HTML, CSS, JavaScript, and Capacitor. All artwork is made from text, emoji, and CSS; gameplay makes no network requests.
+An offline iPhone game collection built with HTML, CSS, JavaScript, and Capacitor. The fixed-height mobile interface has a three-column illustrated game shelf and a pre-game chooser for AI difficulty or local two-player play. Arcade titles use per-game modules on a shared 60 fps canvas physics loop; board titles use modular turn-based rule engines. SVG artwork and synthesized sound are bundled locally; runtime gameplay makes no network requests.
 
 ## Run in a browser
 
-Open `www/index.html` directly or serve the `www` directory with any static web server.
+Serve the `www` folder from any local static web server and open the local address. ES modules are used, so opening `index.html` directly with a `file:` URL may be blocked by the browser.
 
 ## Build the iOS project
 
@@ -17,8 +17,10 @@ npx cap sync ios
 npx cap open ios
 ```
 
-The GitHub Actions workflow at `.github/workflows/build-ipa.yml` builds an unsigned iOS app and uploads a downloadable `.ipa` artifact. An unsigned IPA is a build artifact for development workflows; installing it on a device requires an appropriate signing and distribution process.
+GitHub Actions (`.github/workflows/build-ipa.yml`) builds an unsigned iOS app and uploads a downloadable `.ipa` artifact.
 
-## Games
+## Game modules
 
-Chess, Checkers, Quoridor, 8-Ball Pool, Connect 4, Othello/Reversi, Mancala, Battleship, Gomoku, Dots and Boxes, Tic-Tac-Toe, Ultimate Tic-Tac-Toe, Air Hockey, Pong, Rock Paper Scissors, Blackjack, UNO-style, Go/9x9, Chinese Checkers, Hex, Nim, Memory Duel, Sea Battle, Ludo, and Dominoes. Most board games support local pass-and-play as well as Easy, Medium, and Hard AI. Quick matches use a simulated turn opponent and the same difficulty selector.
+Sixteen canvas arcade and sports games: 8-Ball Pool, Air Hockey, Ping Pong, Finger Soccer, Mini Golf, Bowling, Archery, Knife Hit, Fruit Slice, Sumo Push, Tank Battle, Car Drift Racing, Flappy Duel, Snake Arena, Brick Breaker Duel, and Whack-a-Mole.
+
+Sixteen strategy and quick-play games: Quoridor, Chess, Checkers, Connect 4, Othello / Reversi, Mancala, Battleship, Gomoku, Dots and Boxes, Ultimate Tic-Tac-Toe, Tic-Tac-Toe, Ludo, Chinese Checkers, Hex, Memory Match Duel, and Blackjack / 21.
